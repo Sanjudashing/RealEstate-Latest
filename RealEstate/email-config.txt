@@ -1,0 +1,53 @@
+Email Configuration Instructions for Elite Real Estate Contact Form
+
+To enable email functionality, update the following settings in Contact.aspx.cs:
+
+1. SMTP Server Settings (lines 56-60):
+   - smtpServer: "smtp.gmail.com" (or your email provider's SMTP)
+   - smtpPort: 587 (or your provider's port)
+   - smtpUsername: "your-email@gmail.com" (your actual email)
+   - smtpPassword: "your-app-password" (your email app password)
+   - toEmail: "property-owner@eliterealestate.com" (where inquiries go)
+
+2. Common Email Provider Settings:
+
+Gmail:
+- SMTP Server: smtp.gmail.com
+- Port: 587
+- Security: SSL/TLS
+- App Password Required: Yes (enable 2FA first)
+
+Outlook/Hotmail:
+- SMTP Server: smtp-mail.outlook.com
+- Port: 587
+- Security: STARTTLS
+
+Yahoo:
+- SMTP Server: smtp.mail.yahoo.com
+- Port: 587
+- Security: SSL/TLS
+
+3. Gmail App Password Setup:
+- Enable 2-Factor Authentication
+- Go to Google Account Settings
+- Generate App Password
+- Use the 16-character password (not your regular password)
+
+4. Test Email Functionality:
+- Fill out the contact form
+- Check that both emails are sent:
+  * Inquiry email to property owner
+  * Confirmation email to customer
+
+5. Professional Email Templates:
+- Both emails use HTML formatting
+- Branded with Elite Real Estate styling
+- Mobile-friendly design
+- Clear call-to-action
+
+6. Security Notes:
+- Never commit real email credentials to version control
+- Use environment variables or config files for production
+- Consider using email services like SendGrid for high volume
+
+The contact form now sends professional emails to both the property owner and the customer automatically!

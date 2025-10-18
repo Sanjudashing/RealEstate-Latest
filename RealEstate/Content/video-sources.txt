@@ -1,0 +1,26 @@
+Property-Related Video Sources for Real Estate Website:
+
+1. Drone shots of modern houses:
+   https://assets.mixkit.co/videos/preview/mixkit-drone-shot-of-a-modern-house-857190-large.mp4
+
+2. Luxury home exterior:
+   https://assets.mixkit.co/videos/preview/mixkit-modern-house-with-a-pool-857191-large.mp4
+
+3. Property aerial view:
+   https://assets.mixkit.co/videos/preview/mixkit-house-on-a-hill-857192-large.mp4
+
+4. Modern villa:
+   https://assets.mixkit.co/videos/preview/mixkit-luxury-villa-exterior-857193-large.mp4
+
+To add your own local video:
+1. Save your video file in the Content folder as "property-video.mp4"
+2. Update the video source in Default.aspx to: src="Content/property-video.mp4"
+
+Recommended video specifications:
+- Format: MP4 (H.264 codec)
+- Resolution: 1920x1080 (Full HD) minimum
+- Duration: 10-30 seconds (will loop automatically)
+- File size: Under 10MB for web performance
+- Content: Drone shots, house exteriors, property landscapes
+
+Current fallback image shows a beautiful modern house if video fails to load.

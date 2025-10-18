@@ -1,0 +1,19 @@
+This is a placeholder for a property-related video file.
+
+To add your own property-related video:
+1. Replace this file with your video file (MP4 format recommended)
+2. Rename it to "property-video.mp4"
+3. Update the video source in Default.aspx to use "Content/property-video.mp4"
+
+Recommended video content for real estate:
+- Drone shots of modern houses
+- Interior tours of luxury apartments
+- Farm/property landscapes
+- Villa exteriors and gardens
+- City skylines with residential buildings
+
+Video specifications:
+- Format: MP4
+- Resolution: 1920x1080 (Full HD) or higher
+- Duration: 10-30 seconds (will loop)
+- File size: Keep under 10MB for web performance
